@@ -4,82 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Quilto Support</title>
-<meta name="description" content="Quilto Support · Quilto">
-<link rel="canonical" href="https://roberaf.github.io/quilto-site/">
-<link rel="alternate" hreflang="en" href="https://roberaf.github.io/quilto-site/">
-<link rel="alternate" hreflang="de" href="https://roberaf.github.io/quilto-site/de/">
-<link rel="alternate" hreflang="fr" href="https://roberaf.github.io/quilto-site/fr/">
-<link rel="alternate" hreflang="ja" href="https://roberaf.github.io/quilto-site/ja/">
-<link rel="alternate" hreflang="pt-BR" href="https://roberaf.github.io/quilto-site/pt-BR/">
-<link rel="alternate" hreflang="es" href="https://roberaf.github.io/quilto-site/es/">
-<link rel="alternate" hreflang="es-MX" href="https://roberaf.github.io/quilto-site/es-MX/">
-<link rel="alternate" hreflang="x-default" href="https://roberaf.github.io/quilto-site/">
-<style>
-  :root { --canvas: #FBF8F3; --ink: #2A2320; --soft: #6B605A; --accent: #A3412E; --hairline: rgba(42, 35, 32, 0.14); }
-  @media (prefers-color-scheme: dark) { :root { --canvas: #181513; --ink: #F1ECE6; --soft: #B5AAA1; --accent: #F0A48F; --hairline: rgba(241, 236, 230, 0.16); } }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--canvas); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif; -webkit-font-smoothing: antialiased; }
-  main { max-width: 660px; margin: 0 auto; padding: 32px 18px 64px; }
-  .skip { position: absolute; left: -9999px; } .skip:focus { left: 16px; top: 16px; background: var(--canvas); padding: 8px; }
-  header p { margin: 0; }
-  .brand { font-weight: 700; font-size: 15px; letter-spacing: .02em; color: var(--soft); }
-  h1 { font-size: 30px; line-height: 1.25; margin: 4px 0 8px; }
-  h2 { font-size: 21px; margin: 34px 0 8px; }
-  h3 { font-size: 17px; margin: 22px 0 4px; }
-  p, ul { margin: 0 0 12px; } li { margin-bottom: 6px; }
-  .lead { font-size: 19px; }
-  .soft { color: var(--soft); }
-  a { color: var(--accent); text-underline-offset: 2px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
-  nav ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 14px 0; font-size: 15px; }
-  nav a[aria-current="page"] { color: var(--ink); font-weight: 600; text-decoration: none; }
-  .langs { font-size: 14px; }
-  footer { border-top: 1px solid var(--hairline); margin-top: 40px; padding-top: 16px; font-size: 14px; }
-</style>
+<meta name="theme-color" content="#FBF8F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181513" media="(prefers-color-scheme: dark)">
+<title>Quilt Calculator: Free Quilting Calculators | Quilto</title>
+<meta name="description" content="Free quilt calculators: backing, binding, batting, borders, fabric yardage, HST, flying geese and quilt sizes. Inches or cm, with the math shown.">
+<link rel="canonical" href="https://quiltoapp.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quilto">
+<meta property="og:title" content="Quilt Calculator: Free Quilting Calculators | Quilto">
+<meta property="og:description" content="Free quilt calculators: backing, binding, batting, borders, fabric yardage, HST, flying geese and quilt sizes. Inches or cm, with the math shown.">
+<meta property="og:url" content="https://quiltoapp.com/">
+<meta property="og:image" content="https://quiltoapp.com/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="./assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta name="apple-itunes-app" content="app-id=6843740333">
+<link rel="stylesheet" href="./assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Quilto","url":"https://quiltoapp.com/","description":"Free quilting calculators."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Quilto: Quilting Calculator","operatingSystem":"iOS, iPadOS","applicationCategory":"UtilitiesApplication","url":"https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333","downloadUrl":"https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Quilting calculator for iPhone and iPad: fabric, backing, batting, binding, borders, blocks and triangles, with the math shown."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these quilt calculators free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every calculator on this site is free, needs no account and works on phones, tablets and computers."}},{"@type":"Question","name":"Do the calculators work in centimeters?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every calculator has an inches and centimeters switch. In centimeters, fabric is shown in meters."}},{"@type":"Question","name":"How accurate are the results?","acceptedAnswer":{"@type":"Answer","text":"They use the same formulas and rounding as the Quilto app: cut sizes round up, finished sizes round to the nearest 1/8″, and fabric rounds up to the next 1/8 yard. Each result shows the math so you can check it."}},{"@type":"Question","name":"What does the Quilto app add?","acceptedAnswer":{"@type":"Answer","text":"Quilto for iPhone and iPad saves calculations to projects, designs whole quilts with a cut list and shopping list, and keeps your projects on your device. Every calculator is free in the app."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
-<main>
-<header>
-<p class="brand">Quilto</p>
-<nav aria-label="Support · Privacy Policy · Terms of Use"><ul>
-<li><a href="/quilto-site/" aria-current="page">Support</a></li>
-<li><a href="/quilto-site/privacy/">Privacy Policy</a></li>
-<li><a href="/quilto-site/terms/">Terms of Use</a></li>
-</ul></nav>
-</header>
-<div id="content">
-<h1>Quilto Support</h1>
-
-<p class="lead">Quilto is a quilting calculator for iPhone and iPad. It works out fabric, backing, batting, binding, borders and blocks, and shows the math behind every number. Inches or centimeters, no account needed.</p>
-<h2>Free and Pro</h2>
-<p>Free: every calculator, an unlimited project journal, one saved quilt design with its shopping list and cut list, and up to 3 fabric photos.</p>
-<p>Quilto Pro adds unlimited designs, the pattern pack (a PDF of your design) and unlimited fabric photos. Pro is available as a yearly subscription with a 7-day free trial for eligible new subscribers, a monthly subscription, or a one-time lifetime purchase. Nothing that is free ever becomes Pro.</p>
-<h2>Questions</h2>
-<h3>How do I restore a purchase?</h3>
-<p>In Quilto, open Settings and tap Restore Purchases while signed in with the Apple Account you used to buy.</p>
-<h3>How do I cancel or change a subscription?</h3>
-<p>Subscriptions are managed by Apple. Open the Settings app → your name → Subscriptions → Quilto Pro, or manage it from Settings inside Quilto. See <a href="https://support.apple.com/118428">Apple’s guide</a>. Deleting the app doesn’t cancel a subscription.</p>
-<h3>What happens if my subscription ends?</h3>
-<p>Nothing is deleted or locked. Your designs stay visible and editable. Only new designs, the PDF and fabric photos beyond 3 need Pro again.</p>
-<h3>Where are my projects stored?</h3>
-<p>Only on your device. Quilto has no account, and your projects are never uploaded. Your projects are part of your device backups, so restoring a backup on a new device brings them back.</p>
-<h2>Contact</h2>
-<p>Something not working, or an idea? <a href="https://github.com/RoberAF/quilto-site/issues/new">Open a support request</a> or write to <a href="mailto:hello@bugura.com">hello@bugura.com</a>. Support requests are public, so please don’t include personal information in them.</p>
-</div>
-<footer class="soft">
-<nav aria-label="Language"><ul class="langs">
-<li><a href="/quilto-site/" aria-current="page" lang="en">English</a></li>
-<li><a href="/quilto-site/de/" lang="de" hreflang="de">Deutsch</a></li>
-<li><a href="/quilto-site/fr/" lang="fr" hreflang="fr">Français</a></li>
-<li><a href="/quilto-site/ja/" lang="ja" hreflang="ja">日本語</a></li>
-<li><a href="/quilto-site/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
-<li><a href="/quilto-site/es/" lang="es" hreflang="es">Español (España)</a></li>
-<li><a href="/quilto-site/es-MX/" lang="es-MX" hreflang="es-MX">Español (México)</a></li>
-</ul></nav>
-<p>Quilto · <a href="mailto:hello@bugura.com">hello@bugura.com</a></p>
-</footer>
+<header class="site-header" lang="en"><div class="wrap wide"><a class="brand" href="./"><img src="./assets/favicon-48.png" alt="" width="28" height="28">Quilto</a><nav class="site-nav" aria-label="Main"><ul><li><a href="./" aria-current="page">Calculators</a></li><li><a href="./quilt-size-chart/">Quilt sizes</a></li><li><a href="./support/">Support</a></li></ul></nav><a class="btn get" href="https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333">Get the app</a></div></header>
+<main id="content" class="wrap">
+<section class="hero"><h1>Quilt Calculator</h1>
+<p class="lead">Free quilting calculators for fabric yardage, backing, binding, batting, borders, blocks and triangles. Inches or centimeters, with the math shown for every number.</p>
+<div class="actions"><a class="btn" href="#calculators">Choose a calculator</a><a class="btn btn-ghost" href="https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333">Get the iPhone and iPad app</a></div></section>
+<div class="content" id="calculators"><h2>Fabric and finishing</h2><ul class="cards"><li><a href="./quilt-backing-calculator/"><strong>Quilt Backing Calculator</strong><span>Panels, seams and yardage for the back, or a 108″ wide back</span></a></li><li><a href="./quilt-binding-calculator/"><strong>Quilt Binding Calculator</strong><span>Strips to cut and fabric to buy for the edges</span></a></li><li><a href="./quilt-batting-calculator/"><strong>Quilt Batting Calculator</strong><span>Which batting package to buy, or how much off the roll</span></a></li><li><a href="./quilt-border-calculator/"><strong>Quilt Border Calculator</strong><span>Strip lengths and fabric for up to three borders</span></a></li><li><a href="./fabric-yardage-calculator/"><strong>Quilt Fabric Yardage Calculator</strong><span>Yardage to cut any number of squares or rectangles</span></a></li><li><a href="./precut-calculator/"><strong>Precut and Fat Quarter Calculator</strong><span>Pieces from fat quarters, 5″ and 10″ squares and strips</span></a></li></ul><h2>Quilt size and layout</h2><ul class="cards"><li><a href="./quilt-size-calculator/"><strong>Quilt Size Calculator</strong><span>Finished quilt size from your mattress, drop and pillow tuck</span></a></li><li><a href="./quilt-block-calculator/"><strong>Quilt Block Calculator</strong><span>Quilt size from blocks, sashing and borders, or blocks to fit a size</span></a></li><li><a href="./quilt-sashing-calculator/"><strong>Quilt Sashing Calculator</strong><span>Sashing strips and cornerstones to cut between blocks</span></a></li><li><a href="./on-point-quilt-calculator/"><strong>On Point Quilt Calculator</strong><span>Setting and corner triangles for diagonal layouts</span></a></li></ul><h2>Units and blocks</h2><ul class="cards"><li><a href="./half-square-triangle-calculator/"><strong>Half Square Triangle Calculator</strong><span>Square sizes for HST 2, 4 or 8 at a time</span></a></li><li><a href="./quarter-square-triangle-calculator/"><strong>Quarter Square Triangle Calculator</strong><span>Square sizes for hourglass units</span></a></li><li><a href="./flying-geese-calculator/"><strong>Flying Geese Calculator</strong><span>Rectangles and squares, one at a time or no-waste</span></a></li><li><a href="./fabric-conversion-calculator/"><strong>Fabric Conversion Calculator</strong><span>Inches, centimeters, yards, meters and fractions</span></a></li></ul><h2>Quilt sizes</h2><p>Not sure what size to make? The <a href="./quilt-size-chart/">quilt size chart</a> lists standard sizes from crib to California king.</p>
+<ul class="cards"><li><a href="./twin-quilt-size/"><strong>Twin Quilt Size</strong><span>twin quilt? About 70 × 90 inches</span></a></li><li><a href="./full-quilt-size/"><strong>Full Size Quilt Dimensions</strong><span></span></a></li><li><a href="./queen-quilt-size/"><strong>Queen Size Quilt Dimensions</strong><span>queen size quilt? About 90 × 108 inches</span></a></li><li><a href="./king-quilt-size/"><strong>King Size Quilt Dimensions</strong><span>King size quilt dimensions: about 108 × 108 inches</span></a></li><li><a href="./lap-quilt-size/"><strong>Lap Quilt Size</strong><span>lap or throw quilt? About 50 × 65 inches</span></a></li><li><a href="./crib-quilt-size/"><strong>Crib Quilt Size</strong><span>crib quilt? About 36 × 52 inches</span></a></li></ul>
+<h2>About Quilto</h2>
+<p>Quilto is a quilting calculator for iPhone and iPad. It works out fabric, backing, batting, binding, borders and blocks, shows the math behind every number, and saves it all to your projects. The calculators on this site run the same formulas as the app, ported line by line, and they follow the same rules: cut sizes are rounded up so a piece is never too small, and fabric is rounded up to what a shop will sell you.</p>
+<p>Everything here runs in your browser. There are no cookies and no tracking; your last measurements are kept only on your own device so the calculator remembers them.</p>
+<section class="faq"><h2>Frequently asked questions</h2><h3>Are these quilt calculators free?</h3><p>Yes. Every calculator on this site is free, needs no account and works on phones, tablets and computers.</p><h3>Do the calculators work in centimeters?</h3><p>Yes. Every calculator has an inches and centimeters switch. In centimeters, fabric is shown in meters.</p><h3>How accurate are the results?</h3><p>They use the same formulas and rounding as the Quilto app: cut sizes round up, finished sizes round to the nearest 1/8″, and fabric rounds up to the next 1/8 yard. Each result shows the math so you can check it.</p><h3>What does the Quilto app add?</h3><p>Quilto for iPhone and iPad saves calculations to projects, designs whole quilts with a cut list and shopping list, and keeps your projects on your device. Every calculator is free in the app.</p></section><aside class="cta"><h2>Plan the whole quilt in Quilto</h2><p>Save calculations to projects, print cutting lists and plan the whole quilt in Quilto for iPhone and iPad. Same math as this page, no account needed.</p><p><a class="btn" href="https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333">Get Quilto on the App Store</a></p></aside></div>
 </main>
+<footer class="site-footer" lang="en"><div class="wrap wide"><div class="foot-cols"><div><h2>Calculators</h2><ul><li><a href="./quilt-binding-calculator/">Binding</a></li><li><a href="./quilt-backing-calculator/">Backing</a></li><li><a href="./quilt-batting-calculator/">Batting</a></li><li><a href="./quilt-size-calculator/">Quilt size for a bed</a></li><li><a href="./quilt-block-calculator/">Quilt blocks and layout</a></li><li><a href="./quilt-border-calculator/">Borders</a></li><li><a href="./quilt-sashing-calculator/">Sashing and cornerstones</a></li></ul></div><div><h2>More calculators</h2><ul><li><a href="./half-square-triangle-calculator/">Half-square triangles (HST)</a></li><li><a href="./quarter-square-triangle-calculator/">Quarter-square triangles (QST)</a></li><li><a href="./flying-geese-calculator/">Flying geese</a></li><li><a href="./on-point-quilt-calculator/">On-point setting</a></li><li><a href="./fabric-yardage-calculator/">Fabric yardage for pieces</a></li><li><a href="./precut-calculator/">Precuts</a></li><li><a href="./fabric-conversion-calculator/">Fabric unit converter</a></li></ul></div><div><h2>Quilt sizes</h2><ul><li><a href="./quilt-size-chart/">Quilt size chart</a></li><li><a href="./twin-quilt-size/">Twin and twin XL</a></li><li><a href="./full-quilt-size/">Full (double)</a></li><li><a href="./queen-quilt-size/">Queen</a></li><li><a href="./king-quilt-size/">King and California king</a></li><li><a href="./lap-quilt-size/">Lap and throw</a></li><li><a href="./crib-quilt-size/">Crib and baby</a></li></ul></div><div><h2>Quilto</h2><ul><li><a href="https://apps.apple.com/us/app/quilto-quilting-calculator/id6843740333">Quilto on the App Store</a></li><li><a href="./support/">Support</a></li><li><a href="./privacy/">Privacy Policy</a></li><li><a href="./terms/">Terms of Use</a></li><li><a href="mailto:hello@bugura.com">hello@bugura.com</a></li></ul></div></div><p class="legal">Quilto is a quilting calculator for iPhone and iPad. These web calculators use the same math as the app. No cookies, no tracking.</p></div></footer>
 </body>
 </html>
