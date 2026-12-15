@@ -107,8 +107,9 @@ def check(root: Path, site: str, rel: str, sitemap_urls: set[str], forbid: list[
     words = len(body.split())
     if words < 400:
         warns.append(f"only {words} words")
-    for pat in forbid:
-        m = pat.search(body)
+    for pat in forbid:  # a pattern written as "raw:<regex>" is matched against the raw HTML (head, JSON-LD) instead
+        raw = pat.pattern.startswith("raw:")
+        m = (re.compile(pat.pattern[4:], re.I).search(s) if raw else pat.search(body))
         if m:
             errs.append(f"forbidden phrase: {m.group(0)!r}")
 

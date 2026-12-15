@@ -19,6 +19,17 @@
    "status": "todo"
   },
   {
+   "slug": "quilt-design-software",
+   "kind": "guide",
+   "label": "Quilt design software",
+   "keyword": "quilt design software",
+   "volume_us": 880,
+   "notes": "Cluster (US, DataForSEO 2026-12-15): quilting software 1,300/KD 15 + quilt design software 880/KD 8 + free quilt design software 390 + quilt design app 260 + free quilt design app 140 + best quilt design software 40. Compare desktop/web tools (Electric Quilt 8, PreQuilt, others you can verify) and apps incl. Quilto. Mark which are free.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo",
+   "format": "listicle"
+  },
+  {
    "slug": "how-to-bind-a-quilt",
    "kind": "guide",
    "label": "How to bind a quilt",
@@ -35,6 +46,17 @@
    "keyword": "throw quilt size",
    "volume_us": 2400,
    "notes": "Throw vs lap; check /lap-quilt-size/ first — if it already targets throw, IMPROVE that page instead (title/H1/FAQ) and mark this item skip.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "best-quilting-apps",
+   "kind": "guide",
+   "format": "listicle",
+   "label": "Best quilting apps",
+   "keyword": "quilting apps",
+   "volume_us": 320,
+   "notes": "Also 'quilt app' 320 + 'quilt pattern app' 260 + 'quilt calculator app' 210/KD 9. Mobile apps (iPhone/iPad/Android): design, pattern libraries, calculators, stash/project trackers. Different intent from quilt-design-software (desktop design). Link both ways.",
    "source": "dataforseo-2026-12-15",
    "status": "todo"
   },
@@ -69,6 +91,17 @@
    "status": "todo"
   },
   {
+   "slug": "prequilt-alternative",
+   "kind": "guide",
+   "format": "vs",
+   "label": "PreQuilt alternative",
+   "keyword": "prequilt",
+   "volume_us": 1300,
+   "notes": "'prequilt' is a brand query (1,300/KD 2): the page can only win 'prequilt alternative / vs / review' style traffic. Quilto vs PreQuilt like vaultaire.app/compare/*: who each is for, feature and price table from both official sites, honest. Do after quilt-design-software.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
    "slug": "star-quilt-block",
    "kind": "guide",
    "label": "Sawtooth star block cutting chart",
@@ -95,16 +128,6 @@
    "keyword": "hexagon quilt",
    "volume_us": 1600,
    "notes": "Hexagon side vs width vs height, English paper piecing templates, how many hexagons per quilt size.",
-   "source": "dataforseo-2026-12-15",
-   "status": "todo"
-  },
-  {
-   "slug": "quilt-design-apps",
-   "kind": "guide",
-   "label": "Quilting and quilt design apps",
-   "keyword": "quilt design software",
-   "volume_us": 880,
-   "notes": "Honest comparison page (also 'quilting app' 320, 'quilt design app' 260): what each kind of tool does (design software, pattern apps, calculators). Include Quilto plainly as the calculator option; describe competitors fairly from their own public pages, no invented features or prices; date-stamp it.",
    "source": "dataforseo-2026-12-15",
    "status": "todo"
   },

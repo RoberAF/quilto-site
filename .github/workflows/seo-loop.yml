@@ -31,9 +31,9 @@ jobs:
           PAGES=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- '*index.html' | tr '\n' ' ')
           NEW=$(git diff --name-only --diff-filter=A origin/main...HEAD -- '*index.html' | tr '\n' ' ')
           echo "pages=$NEW" >> "$GITHUB_OUTPUT"
-          python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --sitemap sitemap.xml $NEW
+          python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --sitemap sitemap.xml --forbid seo-loop/forbidden.txt $NEW
           # changed (not new) pages: only structural errors matter, run the same checks
-          for p in $PAGES; do case " $NEW " in *" $p "*) ;; *) python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com $p ;; esac; done
+          for p in $PAGES; do case " $NEW " in *" $p "*) ;; *) python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --forbid seo-loop/forbidden.txt $p ;; esac; done
 
       - name: Merge into main
         run: |

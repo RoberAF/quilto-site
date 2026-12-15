@@ -86,6 +86,31 @@ Si no está, sigue sin ella y apúntalo en el log.
 
    Después añade a mano un enlace contextual, dentro del texto, desde 2 o 3 páginas relacionadas que ya existan. Para una guía de binding, por ejemplo, desde `quilt-binding-calculator`.
 
+### Páginas de comparación (items con `"format": "listicle"` o `"vs"`)
+
+Es el formato de Vaultaire («7 best photo vault apps», «Vaultaire vs Keepsafe») y de Bookmode («Goodreads alternative»), pero en versión honesta. Se hacen como una guía A, con la plantilla `queen-quilt-size`, y con estas reglas añadidas:
+
+- **Estructura:**
+  - respuesta rápida;
+  - «How we picked», con criterios concretos (plataformas, precio, si diseña, si calcula tela, si funciona sin conexión…);
+  - tabla comparativa;
+  - un `<h2>` por herramienta;
+  - FAQ.
+- **Número de herramientas:** entre 5 y 8.
+- **Quilto** sale en la lista con una frase que diga que es nuestra app y con sus limitaciones reales.
+- **Datos de las otras herramientas:** precio, plataformas y funciones se sacan solo de su web oficial o de su página del App Store, abiertas en esta ejecución, con «as of <Month YYYY>». Lo que no puedas comprobar no se escribe.
+- **NUNCA:**
+  - valoraciones con estrellas ni número de reseñas, de ninguna app;
+  - citas de usuarios;
+  - schema `AggregateRating`.
+
+  `seo-loop/forbidden.txt` lo bloquea.
+- **Páginas «Quilto vs X»:**
+  - empiezan diciendo para quién es mejor X;
+  - no traen ningún ataque;
+  - incluyen un apartado de «how to switch» solo si de verdad se puede importar o exportar.
+- **Schema:** se puede usar `ItemList`.
+
 ### B. Mejora (`improve` o candidata de Search Console)
 
 - **Edita la página existente** según las `notes` o las consultas reales que tenga: title, meta, una H2 nueva, una tabla, FAQ en el HTML y en el JSON-LD.
@@ -123,7 +148,7 @@ Si no está, sigue sin ella y apúntalo en el log.
 Tiene que salir sin errores; los avisos se pueden revisar.
 
 ```bash
-python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --sitemap sitemap.xml <ruta>/index.html index.html
+python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --sitemap sitemap.xml --forbid seo-loop/forbidden.txt <ruta>/index.html index.html
 ```
 
 ## Paso 4 — Publicar
