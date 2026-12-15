@@ -1,0 +1,62 @@
+name: SEO loop — validate, merge, deploy, IndexNow
+
+# The daily cloud agent (see seo-loop/SEO_LOOP.md) pushes its work to a branch named
+# claude/seo-YYYY-MM-DD. This workflow checks it, merges it into main, deploys the site
+# and notifies IndexNow. A push by GITHUB_TOKEN does not trigger other workflows, so the
+# deploy is dispatched explicitly and awaited.
+
+on:
+  push:
+    branches: ['claude/seo-**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: seo-loop
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate new and changed pages
+        id: check
+        run: |
+          PAGES=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- '*index.html' | tr '\n' ' ')
+          NEW=$(git diff --name-only --diff-filter=A origin/main...HEAD -- '*index.html' | tr '\n' ' ')
+          echo "pages=$NEW" >> "$GITHUB_OUTPUT"
+          python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com --sitemap sitemap.xml $NEW
+          # changed (not new) pages: only structural errors matter, run the same checks
+          for p in $PAGES; do case " $NEW " in *" $p "*) ;; *) python3 .github/scripts/seo_check.py --root . --site https://quiltoapp.com $p ;; esac; done
+
+      - name: Merge into main
+        run: |
+          git config user.name "seo-loop[bot]"
+          git config user.email "seo-loop@users.noreply.github.com"
+          git checkout main
+          git pull --ff-only origin main
+          git merge --no-ff "origin/${GITHUB_REF_NAME}" -m "seo-loop: merge ${GITHUB_REF_NAME}"
+          git push origin main
+          git push origin --delete "${GITHUB_REF_NAME}"
+
+      - name: Deploy and wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run deploy.yml --ref main
+          sleep 20
+          RUN=$(gh run list --workflow deploy.yml --event workflow_dispatch --limit 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$RUN" --exit-status --interval 20
+
+      - name: IndexNow
+        if: steps.check.outputs.pages != ''
+        run: |
+          URLS="https://quiltoapp.com/"
+          for p in ${{ steps.check.outputs.pages }}; do URLS="$URLS https://quiltoapp.com/${p%index.html}"; done
+          python3 .github/scripts/indexnow.py --site https://quiltoapp.com --key 69ca92e05bef4f8c85c5e515e6ef8675 $URLS
