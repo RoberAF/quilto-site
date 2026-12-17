@@ -25,7 +25,7 @@
       "label": "Quilt design software",
       "keyword": "quilt design software",
       "volume_us": 880,
-      "notes": "Cluster (US, DataForSEO 2026-12-15): quilting software 1,300/KD 15 + quilt design software 880/KD 8 + free quilt design software 390 + quilt design app 260 + free quilt design app 140 + best quilt design software 40. Compare desktop/web tools (Electric Quilt 8, PreQuilt, others you can verify) and apps incl. Quilto. Mark which are free.",
+      "notes": "Cluster (US, DataForSEO 2026-12-15): quilting software 1,300/KD 15 + quilt design software 880/KD 8 + free quilt design software 390 + quilt design app 260 + free quilt design app 140 + best quilt design software 40. Compare desktop/web tools (Electric Quilt 8, PreQuilt, others you can verify) and apps incl. Quilto. Mark which are free. [2026-12-17: skipped, sandbox cannot reach competitor sites to verify facts; needs network allowlist for electricquilt.com, prequilt.com etc.]",
       "source": "dataforseo-2026-12-15",
       "status": "todo",
       "format": "listicle"
@@ -38,7 +38,8 @@
       "volume_us": 4400,
       "notes": "Also covers 'how to make quilt binding' (1,600) and 'quilt binding width' (720): width choice, joining strips on the bias, mitred corners, machine vs hand finish; uses /quilt-binding-calculator/.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-17"
     },
     {
       "slug": "throw-quilt-size",
