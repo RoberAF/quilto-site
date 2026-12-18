@@ -47,9 +47,10 @@
       "label": "Throw quilt size",
       "keyword": "throw quilt size",
       "volume_us": 2400,
-      "notes": "Throw vs lap; check /lap-quilt-size/ first — if it already targets throw, IMPROVE that page instead (title/H1/FAQ) and mark this item skip.",
+      "notes": "Throw vs lap; check /lap-quilt-size/ first — if it already targets throw, IMPROVE that page instead (title/H1/FAQ) and mark this item skip. [2026-12-18: lap-quilt-size already targeted throw; improved that page instead (title/H1/table/FAQ).]",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "skip",
+      "date": "2026-12-18"
     },
     {
       "slug": "best-quilting-apps",
