@@ -20,3 +20,11 @@
 - Cifras comprobadas a mano: 60×72 → 264+20=284 → 7,1 → 8 tiras, 20″ → 5/8 yd; 50×65 → 250 → 7 tiras, 1/2 yd; 90×108 → 416 → 11 tiras, 7/8 yd; la tabla coincide con la de la calculadora de binding.
 - Enlaces contextuales desde quilt-binding-calculator y queen-quilt-size.
 - Necesita humano: permitir en la red del entorno las webs de las herramientas de diseño (electricquilt.com, prequilt.com…) para poder hacer `quilt-design-software`.
+
+## 2026-12-18 — mejora
+- Tarea: mejora de `lap-quilt-size` para «throw quilt size» (2.400/mes EE. UU.); el item `throw-quilt-size` pasa a `skip` porque esa página ya cubría throw. `quilt-design-software` sigue sin poder hacerse (sin verificación de webs de competidores).
+- URL: https://quiltoapp.com/lap-quilt-size/
+- Cambios: title/H1/meta con «throw quilt size», nueva sección «Throw quilt size vs lap quilt size» con tabla en pulgadas y cm, 2 FAQ nuevas (HTML y JSON-LD), `lastmod` en sitemap.
+- Search Console: sí. El sitio sigue con 0 clics; ninguna página con 100+ impresiones ni candidata a mejora (200+); ninguna consulta nueva con 20+ impresiones. Sin items nuevos. «throw quilt size chart» ya llega a lap-quilt-size (pos. 48).
+- Cifras comprobadas: 60×2,54=152,4; 72×2,54=182,9; 50+8=58 y 65+8=73 → paquete twin 72×90 sirve, 60×60 no.
+- Problemas: ninguno.
