@@ -28,3 +28,11 @@
 - Search Console: sí. El sitio sigue con 0 clics; ninguna página con 100+ impresiones ni candidata a mejora (200+); ninguna consulta nueva con 20+ impresiones. Sin items nuevos. «throw quilt size chart» ya llega a lap-quilt-size (pos. 48).
 - Cifras comprobadas: 60×2,54=152,4; 72×2,54=182,9; 50+8=58 y 65+8=73 → paquete twin 72×90 sirve, 60×60 no.
 - Problemas: ninguno.
+
+## 2026-12-19 — guía nueva
+- Tarea: guía `how-to-make-a-rag-quilt` (keyword «how to make a rag quilt», 2.400/mes EE. UU.). Se saltaron `quilt-design-software` y `best-quilting-apps` (comparativas): el entorno sigue sin poder abrir las webs de competidores (electricquilt.com devuelve 403 del proxy).
+- URL: https://quiltoapp.com/how-to-make-a-rag-quilt/
+- Search Console: sí. Ninguna página con 100+ impresiones (máx. 93 la portada), ninguna candidata a mejora (200+), ninguna consulta nueva con 20+ impresiones. Sin items nuevos. 0 clics en el sitio.
+- Cifras comprobadas con node: ancho = n×(C−1)+1; 6″: 10×12 → 51×61 (120 bloques), 14×18 → 71×91, 18×21 → 91×106; 8″: 7×9 → 50×64, 10×13 → 71×92, 13×15 → 92×106; 36 cuadrados/yd (6″) y 20/yd (8″) con 40″ útiles; 120/36=3,33 → 3 3/8 yd por cara.
+- Enlaces contextuales desde fabric-yardage-calculator y how-to-bind-a-quilt.
+- Necesita humano: permitir en la red del entorno las webs de las herramientas de diseño (electricquilt.com, prequilt.com…) para las comparativas.

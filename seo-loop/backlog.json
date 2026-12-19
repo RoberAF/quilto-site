@@ -71,7 +71,8 @@
       "volume_us": 2400,
       "notes": "Square size, layers, seam allowance, clipping; fabric math with /fabric-yardage-calculator/.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-19"
     },
     {
       "slug": "quilt-as-you-go",
