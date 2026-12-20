@@ -36,3 +36,11 @@
 - Cifras comprobadas con node: ancho = n×(C−1)+1; 6″: 10×12 → 51×61 (120 bloques), 14×18 → 71×91, 18×21 → 91×106; 8″: 7×9 → 50×64, 10×13 → 71×92, 13×15 → 92×106; 36 cuadrados/yd (6″) y 20/yd (8″) con 40″ útiles; 120/36=3,33 → 3 3/8 yd por cara.
 - Enlaces contextuales desde fabric-yardage-calculator y how-to-bind-a-quilt.
 - Necesita humano: permitir en la red del entorno las webs de las herramientas de diseño (electricquilt.com, prequilt.com…) para las comparativas.
+
+## 2026-12-20 — mejora
+- Tarea: mejora de `half-square-triangle-calculator` (item `half-square-triangle-chart`). Domingo sin candidatas (ninguna página con 200+ impresiones; máx. 109 la portada), se toma el primer `improve`.
+- URL: https://quiltoapp.com/half-square-triangle-calculator/
+- Cambios: title/meta/og con «HST size chart», nuevas secciones «How many squares for your HSTs» (parejas para 4–100 unidades) y «HST size chart in centimeters», 2 FAQ nuevas (HTML y JSON-LD), `lastmod` en sitemap. La tabla de tamaños en pulgadas ya existía.
+- Search Console: sí. 0 clics; sin consultas nuevas con 20+ impresiones (solo «quilto» y «quilt backing calculator» en la portada). Sin items nuevos ni traducciones (ninguna página EN con 100+ impresiones salvo la portada).
+- Cifras comprobadas con node: ceil(n/2), ceil(n/4), ceil(n/8) para 4…100; cm: f+2,2225 y f+1,27 redondeado al mm superior (10 cm → 12,3 / 11,3, coincide con el texto existente).
+- Problemas: ninguno. Comparativas siguen bloqueadas por red.

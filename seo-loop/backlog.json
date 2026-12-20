@@ -153,7 +153,8 @@
       "volume_us": 720,
       "notes": "IMPROVE /half-square-triangle-calculator/: add a printable size chart table (finished → cut, 1, 2, 4, 8 at a time) and an FAQ. Do not create a new URL.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-20"
     },
     {
       "slug": "california-king-quilt-size",
