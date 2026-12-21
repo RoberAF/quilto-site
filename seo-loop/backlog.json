@@ -82,7 +82,8 @@
       "volume_us": 1900,
       "notes": "Methods (sashing join, block-by-block), sizing math, batting per block.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-21"
     },
     {
       "slug": "log-cabin-quilt-block",

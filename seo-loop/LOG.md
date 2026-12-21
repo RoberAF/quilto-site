@@ -44,3 +44,11 @@
 - Search Console: sí. 0 clics; sin consultas nuevas con 20+ impresiones (solo «quilto» y «quilt backing calculator» en la portada). Sin items nuevos ni traducciones (ninguna página EN con 100+ impresiones salvo la portada).
 - Cifras comprobadas con node: ceil(n/2), ceil(n/4), ceil(n/8) para 4…100; cm: f+2,2225 y f+1,27 redondeado al mm superior (10 cm → 12,3 / 11,3, coincide con el texto existente).
 - Problemas: ninguno. Comparativas siguen bloqueadas por red.
+
+## 2026-12-21 — guía nueva
+- Tarea: guía `quilt-as-you-go` (keyword «quilt as you go», 1.900/mes EE. UU.). Se siguen saltando las comparativas (sin acceso a webs de competidores).
+- URL: https://quiltoapp.com/quilt-as-you-go/
+- Search Console: sí (solo por página). 0 clics salvo 1 en la portada; máx. 120 impresiones (portada), ninguna candidata a mejora (200+). Páginas EN con 100+ impresiones: queen-quilt-size (108), fabric-conversion-calculator (107); no se crearon items de traducción en esta ejecución.
+- Cifras comprobadas con node: bloques 12″: recortado 12 1/2″, batting/backing 14″; 40÷14=2 por fila; 12→6 filas→84″→2 3/8 yd; 20→10→140″→4 yd; 48→24→336″→9 3/8 yd; 72→36→504″→14 yd. Tiras de unión 1 1/2″: 3×4=204″→6 tiras→1/4 yd; 4×5=372″→10→1/2 yd; 6×8=984″→25→1 1/8 yd; 8×9=1524″→39→1 5/8 yd.
+- Enlaces contextuales desde how-to-bind-a-quilt y quilt-batting-calculator.
+- Necesita humano: permitir en la red las webs de las herramientas de diseño para las comparativas.
