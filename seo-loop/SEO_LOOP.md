@@ -51,6 +51,16 @@ Si no está, sigue sin ella y apúntalo en el log.
 | Domingo | La mejor candidata a mejora o el primer `improve`. Si no hay ninguno, el siguiente item. |
 | Resto | El primer item `todo` que no sea `translation` |
 
+
+**Si el item elegido es una comparación** (`format` `listicle` o `vs`) y no se puede verificar, **no te pares**: pasa al siguiente item normal del mismo tipo. Ver «Bloqueos».
+
+### Bloqueos
+
+- Si una fuente no se puede abrir (error de red, `ENOTFOUND`, 404 o bloqueo), **no la sustituyas por memoria** y **no te pares**.
+- Marca el item en `seo-loop/backlog.json` como `"status": "blocked"` con `"blocked_reason": "<fuente y error>"`.
+- Luego haz el siguiente item del mismo tipo que sí se pueda verificar, y regístralo todo en `LOG.md`.
+- Un item `blocked` no vuelve a salir hasta que una persona lo ponga en `todo`.
+
 ### A. Guía, tamaño o calculadora nueva
 
 1. **Plantilla.**

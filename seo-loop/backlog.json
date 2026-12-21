@@ -1,241 +1,244 @@
 {
-  "_doc": "Cola del bucle SEO de quiltoapp.com. Orden = prioridad (volumen mensual en EE. UU., DataForSEO vía OpenSEO, 2026-12-15). kind: guide | size | calculator | improve | translation. status: todo | done | skip. El agente añade arriba huecos de Search Console (source 'gsc') y, cuando una página EN tenga ≥100 impresiones/28 días, sus traducciones (kind 'translation').",
-  "translation_order": [
-    "de",
-    "fr",
-    "es",
-    "pt-BR",
-    "ja"
-  ],
-  "items": [
-    {
-      "slug": "fat-quarter-size",
-      "kind": "guide",
-      "label": "Fat quarter size",
-      "keyword": "fat quarter size",
-      "volume_us": 9900,
-      "notes": "Dimensions of a fat quarter vs a long quarter, usable area, what you can cut from one (5″/10″ squares, 2½″ strips), how many make a quilt; link /precut-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "done",
-      "date": "2026-12-16"
-    },
-    {
-      "slug": "quilt-design-software",
-      "kind": "guide",
-      "label": "Quilt design software",
-      "keyword": "quilt design software",
-      "volume_us": 880,
-      "notes": "Cluster (US, DataForSEO 2026-12-15): quilting software 1,300/KD 15 + quilt design software 880/KD 8 + free quilt design software 390 + quilt design app 260 + free quilt design app 140 + best quilt design software 40. Compare desktop/web tools (Electric Quilt 8, PreQuilt, others you can verify) and apps incl. Quilto. Mark which are free. [2026-12-17: skipped, sandbox cannot reach competitor sites to verify facts; needs network allowlist for electricquilt.com, prequilt.com etc.]",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo",
-      "format": "listicle"
-    },
-    {
-      "slug": "how-to-bind-a-quilt",
-      "kind": "guide",
-      "label": "How to bind a quilt",
-      "keyword": "how to bind a quilt",
-      "volume_us": 4400,
-      "notes": "Also covers 'how to make quilt binding' (1,600) and 'quilt binding width' (720): width choice, joining strips on the bias, mitred corners, machine vs hand finish; uses /quilt-binding-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "done",
-      "date": "2026-12-17"
-    },
-    {
-      "slug": "throw-quilt-size",
-      "kind": "size",
-      "label": "Throw quilt size",
-      "keyword": "throw quilt size",
-      "volume_us": 2400,
-      "notes": "Throw vs lap; check /lap-quilt-size/ first — if it already targets throw, IMPROVE that page instead (title/H1/FAQ) and mark this item skip. [2026-12-18: lap-quilt-size already targeted throw; improved that page instead (title/H1/table/FAQ).]",
-      "source": "dataforseo-2026-12-15",
-      "status": "skip",
-      "date": "2026-12-18"
-    },
-    {
-      "slug": "best-quilting-apps",
-      "kind": "guide",
-      "format": "listicle",
-      "label": "Best quilting apps",
-      "keyword": "quilting apps",
-      "volume_us": 320,
-      "notes": "Also 'quilt app' 320 + 'quilt pattern app' 260 + 'quilt calculator app' 210/KD 9. Mobile apps (iPhone/iPad/Android): design, pattern libraries, calculators, stash/project trackers. Different intent from quilt-design-software (desktop design). Link both ways.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "how-to-make-a-rag-quilt",
-      "kind": "guide",
-      "label": "How to make a rag quilt",
-      "keyword": "how to make a rag quilt",
-      "volume_us": 2400,
-      "notes": "Square size, layers, seam allowance, clipping; fabric math with /fabric-yardage-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "done",
-      "date": "2026-12-19"
-    },
-    {
-      "slug": "quilt-as-you-go",
-      "kind": "guide",
-      "label": "Quilt as you go",
-      "keyword": "quilt as you go",
-      "volume_us": 1900,
-      "notes": "Methods (sashing join, block-by-block), sizing math, batting per block.",
-      "source": "dataforseo-2026-12-15",
-      "status": "done",
-      "date": "2026-12-21"
-    },
-    {
-      "slug": "log-cabin-quilt-block",
-      "kind": "guide",
-      "label": "Log cabin block cutting chart",
-      "keyword": "log cabin quilt block",
-      "volume_us": 1600,
-      "notes": "Cutting chart per finished block size (6/8/10/12″), strip widths, layouts; link /quilt-block-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "prequilt-alternative",
-      "kind": "guide",
-      "format": "vs",
-      "label": "PreQuilt alternative",
-      "keyword": "prequilt",
-      "volume_us": 1300,
-      "notes": "'prequilt' is a brand query (1,300/KD 2): the page can only win 'prequilt alternative / vs / review' style traffic. Quilto vs PreQuilt like vaultaire.app/compare/*: who each is for, feature and price table from both official sites, honest. Do after quilt-design-software.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "star-quilt-block",
-      "kind": "guide",
-      "label": "Sawtooth star block cutting chart",
-      "keyword": "star quilt block",
-      "volume_us": 1900,
-      "notes": "Sawtooth/Ohio star cutting chart per finished size using flying geese + HST math; link /flying-geese-calculator/ and /half-square-triangle-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "table-runner-size",
-      "kind": "size",
-      "label": "Table runner size",
-      "keyword": "table runner size",
-      "volume_us": 1300,
-      "notes": "Standard runner sizes by table size and overhang; quilted runner fabric needs.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "hexagon-quilt",
-      "kind": "guide",
-      "label": "Hexagon quilt sizes and math",
-      "keyword": "hexagon quilt",
-      "volume_us": 1600,
-      "notes": "Hexagon side vs width vs height, English paper piecing templates, how many hexagons per quilt size.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "nine-patch-quilt",
-      "kind": "guide",
-      "label": "Nine patch quilt cutting chart",
-      "keyword": "nine patch quilt",
-      "volume_us": 720,
-      "notes": "Cutting chart per finished block size, layout math for each bed size.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "half-square-triangle-chart",
-      "kind": "improve",
-      "label": "HST chart",
-      "keyword": "half square triangle chart",
-      "volume_us": 720,
-      "notes": "IMPROVE /half-square-triangle-calculator/: add a printable size chart table (finished → cut, 1, 2, 4, 8 at a time) and an FAQ. Do not create a new URL.",
-      "source": "dataforseo-2026-12-15",
-      "status": "done",
-      "date": "2026-12-20"
-    },
-    {
-      "slug": "california-king-quilt-size",
-      "kind": "improve",
-      "label": "California king",
-      "keyword": "california king quilt size",
-      "volume_us": 590,
-      "notes": "IMPROVE /king-quilt-size/ (already covers Cal king): make the Cal king part answer the query directly (H2, dimensions, FAQ). No new URL.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "fat-eighth-size",
-      "kind": "guide",
-      "label": "Fat eighth size",
-      "keyword": "fat eighth size",
-      "volume_us": 590,
-      "notes": "Fat eighth dimensions and yield; link fat-quarter-size page.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "how-to-square-up-a-quilt",
-      "kind": "guide",
-      "label": "How to square up a quilt",
-      "keyword": "how to square up a quilt",
-      "volume_us": 320,
-      "notes": "Blocks and finished quilt; measuring, trimming, rulers.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "seam-allowance-for-quilting",
-      "kind": "guide",
-      "label": "Quilting seam allowance",
-      "keyword": "seam allowance for quilting",
-      "volume_us": 320,
-      "notes": "Why ¼″, scant ¼″, testing, how it changes cut sizes (math shown).",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "jelly-roll-size",
-      "kind": "guide",
-      "label": "Jelly roll size",
-      "keyword": "jelly roll size",
-      "volume_us": 260,
-      "notes": "Strip count and size, yardage equivalent, what a jelly roll makes; also charm pack (170) and layer cake (40) sizes on the same page as a precut size chart; link /precut-calculator/.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "quilt-cost-calculator",
-      "kind": "calculator",
-      "label": "Quilt cost calculator",
-      "keyword": "quilt pricing calculator",
-      "volume_us": 210,
-      "notes": "NEW TOOL: fabric (yardage × price), batting, thread, longarm per sq in, hours × rate → materials cost and a price. Also answers 'how much does it cost to make a quilt' (110). Plain JS in the page like the other calculators.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "flying-geese-size-chart",
-      "kind": "improve",
-      "label": "Flying geese chart",
-      "keyword": "flying geese size chart",
-      "volume_us": 140,
-      "notes": "IMPROVE /flying-geese-calculator/: add a size chart table and FAQ. No new URL.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    },
-    {
-      "slug": "quilt-math",
-      "kind": "guide",
-      "label": "Quilt math basics",
-      "keyword": "quilt math",
-      "volume_us": 260,
-      "notes": "Hub guide: seam allowance, finished vs cut, yardage, binding, backing; links to every calculator.",
-      "source": "dataforseo-2026-12-15",
-      "status": "todo"
-    }
-  ]
+ "_doc": "Cola del bucle SEO de quiltoapp.com. Orden = prioridad (volumen mensual en EE. UU., DataForSEO vía OpenSEO, 2026-12-15). kind: guide | size | calculator | improve | translation. status: todo | done | skip. El agente añade arriba huecos de Search Console (source 'gsc') y, cuando una página EN tenga ≥100 impresiones/28 días, sus traducciones (kind 'translation').",
+ "translation_order": [
+  "de",
+  "fr",
+  "es",
+  "pt-BR",
+  "ja"
+ ],
+ "items": [
+  {
+   "slug": "fat-quarter-size",
+   "kind": "guide",
+   "label": "Fat quarter size",
+   "keyword": "fat quarter size",
+   "volume_us": 9900,
+   "notes": "Dimensions of a fat quarter vs a long quarter, usable area, what you can cut from one (5″/10″ squares, 2½″ strips), how many make a quilt; link /precut-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "done",
+   "date": "2026-12-16"
+  },
+  {
+   "slug": "quilt-design-software",
+   "kind": "guide",
+   "label": "Quilt design software",
+   "keyword": "quilt design software",
+   "volume_us": 880,
+   "notes": "Cluster (US, DataForSEO 2026-12-15): quilting software 1,300/KD 15 + quilt design software 880/KD 8 + free quilt design software 390 + quilt design app 260 + free quilt design app 140 + best quilt design software 40. Compare desktop/web tools (Electric Quilt 8, PreQuilt, others you can verify) and apps incl. Quilto. Mark which are free. [2026-12-17: skipped, sandbox cannot reach competitor sites to verify facts; needs network allowlist for electricquilt.com, prequilt.com etc.]",
+   "source": "dataforseo-2026-12-15",
+   "status": "blocked",
+   "format": "listicle",
+   "blocked_reason": "Webs de competidores no verificables desde el entorno de la tarea (dic)"
+  },
+  {
+   "slug": "how-to-bind-a-quilt",
+   "kind": "guide",
+   "label": "How to bind a quilt",
+   "keyword": "how to bind a quilt",
+   "volume_us": 4400,
+   "notes": "Also covers 'how to make quilt binding' (1,600) and 'quilt binding width' (720): width choice, joining strips on the bias, mitred corners, machine vs hand finish; uses /quilt-binding-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "done",
+   "date": "2026-12-17"
+  },
+  {
+   "slug": "throw-quilt-size",
+   "kind": "size",
+   "label": "Throw quilt size",
+   "keyword": "throw quilt size",
+   "volume_us": 2400,
+   "notes": "Throw vs lap; check /lap-quilt-size/ first — if it already targets throw, IMPROVE that page instead (title/H1/FAQ) and mark this item skip. [2026-12-18: lap-quilt-size already targeted throw; improved that page instead (title/H1/table/FAQ).]",
+   "source": "dataforseo-2026-12-15",
+   "status": "skip",
+   "date": "2026-12-18"
+  },
+  {
+   "slug": "best-quilting-apps",
+   "kind": "guide",
+   "format": "listicle",
+   "label": "Best quilting apps",
+   "keyword": "quilting apps",
+   "volume_us": 320,
+   "notes": "Also 'quilt app' 320 + 'quilt pattern app' 260 + 'quilt calculator app' 210/KD 9. Mobile apps (iPhone/iPad/Android): design, pattern libraries, calculators, stash/project trackers. Different intent from quilt-design-software (desktop design). Link both ways.",
+   "source": "dataforseo-2026-12-15",
+   "status": "blocked",
+   "blocked_reason": "Webs de competidores no verificables desde el entorno de la tarea (dic)"
+  },
+  {
+   "slug": "how-to-make-a-rag-quilt",
+   "kind": "guide",
+   "label": "How to make a rag quilt",
+   "keyword": "how to make a rag quilt",
+   "volume_us": 2400,
+   "notes": "Square size, layers, seam allowance, clipping; fabric math with /fabric-yardage-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "done",
+   "date": "2026-12-19"
+  },
+  {
+   "slug": "quilt-as-you-go",
+   "kind": "guide",
+   "label": "Quilt as you go",
+   "keyword": "quilt as you go",
+   "volume_us": 1900,
+   "notes": "Methods (sashing join, block-by-block), sizing math, batting per block.",
+   "source": "dataforseo-2026-12-15",
+   "status": "done",
+   "date": "2026-12-21"
+  },
+  {
+   "slug": "log-cabin-quilt-block",
+   "kind": "guide",
+   "label": "Log cabin block cutting chart",
+   "keyword": "log cabin quilt block",
+   "volume_us": 1600,
+   "notes": "Cutting chart per finished block size (6/8/10/12″), strip widths, layouts; link /quilt-block-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "prequilt-alternative",
+   "kind": "guide",
+   "format": "vs",
+   "label": "PreQuilt alternative",
+   "keyword": "prequilt",
+   "volume_us": 1300,
+   "notes": "'prequilt' is a brand query (1,300/KD 2): the page can only win 'prequilt alternative / vs / review' style traffic. Quilto vs PreQuilt like vaultaire.app/compare/*: who each is for, feature and price table from both official sites, honest. Do after quilt-design-software.",
+   "source": "dataforseo-2026-12-15",
+   "status": "blocked",
+   "blocked_reason": "Webs de competidores no verificables desde el entorno de la tarea (dic)"
+  },
+  {
+   "slug": "star-quilt-block",
+   "kind": "guide",
+   "label": "Sawtooth star block cutting chart",
+   "keyword": "star quilt block",
+   "volume_us": 1900,
+   "notes": "Sawtooth/Ohio star cutting chart per finished size using flying geese + HST math; link /flying-geese-calculator/ and /half-square-triangle-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "table-runner-size",
+   "kind": "size",
+   "label": "Table runner size",
+   "keyword": "table runner size",
+   "volume_us": 1300,
+   "notes": "Standard runner sizes by table size and overhang; quilted runner fabric needs.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "hexagon-quilt",
+   "kind": "guide",
+   "label": "Hexagon quilt sizes and math",
+   "keyword": "hexagon quilt",
+   "volume_us": 1600,
+   "notes": "Hexagon side vs width vs height, English paper piecing templates, how many hexagons per quilt size.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "nine-patch-quilt",
+   "kind": "guide",
+   "label": "Nine patch quilt cutting chart",
+   "keyword": "nine patch quilt",
+   "volume_us": 720,
+   "notes": "Cutting chart per finished block size, layout math for each bed size.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "half-square-triangle-chart",
+   "kind": "improve",
+   "label": "HST chart",
+   "keyword": "half square triangle chart",
+   "volume_us": 720,
+   "notes": "IMPROVE /half-square-triangle-calculator/: add a printable size chart table (finished → cut, 1, 2, 4, 8 at a time) and an FAQ. Do not create a new URL.",
+   "source": "dataforseo-2026-12-15",
+   "status": "done",
+   "date": "2026-12-20"
+  },
+  {
+   "slug": "california-king-quilt-size",
+   "kind": "improve",
+   "label": "California king",
+   "keyword": "california king quilt size",
+   "volume_us": 590,
+   "notes": "IMPROVE /king-quilt-size/ (already covers Cal king): make the Cal king part answer the query directly (H2, dimensions, FAQ). No new URL.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "fat-eighth-size",
+   "kind": "guide",
+   "label": "Fat eighth size",
+   "keyword": "fat eighth size",
+   "volume_us": 590,
+   "notes": "Fat eighth dimensions and yield; link fat-quarter-size page.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "how-to-square-up-a-quilt",
+   "kind": "guide",
+   "label": "How to square up a quilt",
+   "keyword": "how to square up a quilt",
+   "volume_us": 320,
+   "notes": "Blocks and finished quilt; measuring, trimming, rulers.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "seam-allowance-for-quilting",
+   "kind": "guide",
+   "label": "Quilting seam allowance",
+   "keyword": "seam allowance for quilting",
+   "volume_us": 320,
+   "notes": "Why ¼″, scant ¼″, testing, how it changes cut sizes (math shown).",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "jelly-roll-size",
+   "kind": "guide",
+   "label": "Jelly roll size",
+   "keyword": "jelly roll size",
+   "volume_us": 260,
+   "notes": "Strip count and size, yardage equivalent, what a jelly roll makes; also charm pack (170) and layer cake (40) sizes on the same page as a precut size chart; link /precut-calculator/.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "quilt-cost-calculator",
+   "kind": "calculator",
+   "label": "Quilt cost calculator",
+   "keyword": "quilt pricing calculator",
+   "volume_us": 210,
+   "notes": "NEW TOOL: fabric (yardage × price), batting, thread, longarm per sq in, hours × rate → materials cost and a price. Also answers 'how much does it cost to make a quilt' (110). Plain JS in the page like the other calculators.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "flying-geese-size-chart",
+   "kind": "improve",
+   "label": "Flying geese chart",
+   "keyword": "flying geese size chart",
+   "volume_us": 140,
+   "notes": "IMPROVE /flying-geese-calculator/: add a size chart table and FAQ. No new URL.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  },
+  {
+   "slug": "quilt-math",
+   "kind": "guide",
+   "label": "Quilt math basics",
+   "keyword": "quilt math",
+   "volume_us": 260,
+   "notes": "Hub guide: seam allowance, finished vs cut, yardage, binding, backing; links to every calculator.",
+   "source": "dataforseo-2026-12-15",
+   "status": "todo"
+  }
+ ]
 }
