@@ -52,3 +52,12 @@
 - Cifras comprobadas con node: bloques 12″: recortado 12 1/2″, batting/backing 14″; 40÷14=2 por fila; 12→6 filas→84″→2 3/8 yd; 20→10→140″→4 yd; 48→24→336″→9 3/8 yd; 72→36→504″→14 yd. Tiras de unión 1 1/2″: 3×4=204″→6 tiras→1/4 yd; 4×5=372″→10→1/2 yd; 6×8=984″→25→1 1/8 yd; 8×9=1524″→39→1 5/8 yd.
 - Enlaces contextuales desde how-to-bind-a-quilt y quilt-batting-calculator.
 - Necesita humano: permitir en la red las webs de las herramientas de diseño para las comparativas.
+
+## 2026-12-22 — traducción
+- Tarea: traducción al alemán de `queen-quilt-size` → `de/queen-quilt-groesse/` (no había items `translation`; se crearon desde Search Console: queen-quilt-size 116 impresiones, crib-quilt-size 108, fabric-conversion-calculator 113).
+- URL: https://quiltoapp.com/de/queen-quilt-groesse/
+- Search Console: sí. 1 clic en el sitio; ninguna consulta nueva con 20+ impresiones sin página (solo «quilt backing calculator» en la portada, pos. 8,9); ninguna candidata a mejora (200+).
+- Elegida una página sin calculadora porque `assets/calc.js` tiene los textos de resultado en inglés y no se puede tocar. Se crearon items de traducción solo para queen y crib (fr, es, pt-BR, ja; crib también de).
+- Cifras comprobadas: 90×2,54=228,6; 108×2,54=274,3; 60×80→152,4×203,2; 84×92→213,4×233,7; 84×102→213,4×259,1; 8 1/4 yd×0,9144=7,54 m; 3 1/4 yd=2,97 m; 7/8 yd=0,80 m.
+- Enlace desde la lista «Rechner» nueva en `de/index.html`. Hreflang recíproco con site_tool.
+- Necesita humano: `calc.js` no tiene i18n, así que `fabric-conversion-calculator` (113 impresiones) y el resto de calculadoras no se pueden traducir de verdad; hace falta soporte de textos por idioma en el JS.
