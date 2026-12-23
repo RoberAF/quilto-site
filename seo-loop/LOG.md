@@ -61,3 +61,11 @@
 - Cifras comprobadas: 90×2,54=228,6; 108×2,54=274,3; 60×80→152,4×203,2; 84×92→213,4×233,7; 84×102→213,4×259,1; 8 1/4 yd×0,9144=7,54 m; 3 1/4 yd=2,97 m; 7/8 yd=0,80 m.
 - Enlace desde la lista «Rechner» nueva en `de/index.html`. Hreflang recíproco con site_tool.
 - Necesita humano: `calc.js` no tiene i18n, así que `fabric-conversion-calculator` (113 impresiones) y el resto de calculadoras no se pueden traducir de verdad; hace falta soporte de textos por idioma en el JS.
+
+## 2026-12-23 — guía nueva
+- Tarea: guía `log-cabin-quilt-block` (keyword «log cabin quilt block», 1.600/mes EE. UU.). Comparativas siguen bloqueadas (sin acceso a webs de competidores).
+- URL: https://quiltoapp.com/log-cabin-quilt-block/
+- Search Console: sí. 1 clic en el sitio; sin consultas nuevas con 20+ impresiones sin página (solo «quilt backing calculator» y «quilto» en la portada). Páginas EN con 100+ impresiones: crib-quilt-size (112), fabric-conversion-calculator (119), king-quilt-size (108), queen-quilt-size (121), fabric-yardage-calculator (103); king-quilt-size aún sin items de traducción. Ninguna candidata a mejora (200+).
+- Cifras comprobadas con Python (Fractions) y a mano: finished = 2w(rondas+1); tronco de ronda r = 2r·w, (2r+1)·w, (2r+1)·w, (2r+2)·w; tira por bloque = w(4n²+8n)+2n → 12″/1″/5 rondas = 150″ (luz 70″, oscuro 80″), 6″/1″/2 = 36″, 8″/1″/3 = 66″, 10″/1″/4 = 104″, 12″/1½″/3 = 96″, 12″/2″/2 = 68″. Ejemplo de 20 bloques: 35 tiras claras mín. (39 con 10 % → 1 5/8 yd), 40 oscuras (44 → 1 7/8 yd).
+- Enlaces contextuales desde quilt-block-calculator y precut-calculator.
+- Problemas: ninguno.
