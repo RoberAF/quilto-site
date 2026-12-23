@@ -187,7 +187,8 @@
       "volume_us": 1600,
       "notes": "Cutting chart per finished block size (6/8/10/12″), strip widths, layouts; link /quilt-block-calculator/.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-23"
     },
     {
       "slug": "prequilt-alternative",
