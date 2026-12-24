@@ -69,3 +69,11 @@
 - Cifras comprobadas con Python (Fractions) y a mano: finished = 2w(rondas+1); tronco de ronda r = 2r·w, (2r+1)·w, (2r+1)·w, (2r+2)·w; tira por bloque = w(4n²+8n)+2n → 12″/1″/5 rondas = 150″ (luz 70″, oscuro 80″), 6″/1″/2 = 36″, 8″/1″/3 = 66″, 10″/1″/4 = 104″, 12″/1½″/3 = 96″, 12″/2″/2 = 68″. Ejemplo de 20 bloques: 35 tiras claras mín. (39 con 10 % → 1 5/8 yd), 40 oscuras (44 → 1 7/8 yd).
 - Enlaces contextuales desde quilt-block-calculator y precut-calculator.
 - Problemas: ninguno.
+
+## 2026-12-24 — traducción
+- Tarea: traducción al japonés de `crib-quilt-size` → `ja/crib-quilt-saizu/` (primera `translation` pendiente; jueves).
+- URL: https://quiltoapp.com/ja/crib-quilt-saizu/
+- Search Console: sí (solo por página). 1 clic en el sitio; crib-quilt-size 119 impresiones, queen 130, fabric-conversion 127, king 113, fabric-yardage 108. Ninguna candidata a mejora (200+). No se pidió consulta query+page.
+- Conversiones comprobadas: 36×2,54=91,4; 52×2,54=132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm.
+- Enlace desde nueva lista «計算ツール» en `ja/index.html`. Hreflang recíproco con site_tool.
+- Problemas: ninguno. Comparativas siguen bloqueadas por red.

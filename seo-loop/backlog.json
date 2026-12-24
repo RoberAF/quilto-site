@@ -25,8 +25,10 @@
       "en_slug": "crib-quilt-size",
       "lang": "ja",
       "source": "gsc",
-      "status": "todo",
-      "notes": "EN page has 100+ impressions in 28 days; static page, no calc.js"
+      "status": "done",
+      "notes": "EN page has 100+ impressions in 28 days; static page, no calc.js",
+      "date": "2026-12-24",
+      "url": "ja/crib-quilt-saizu/"
     },
     {
       "slug": "pt-BR/crib-quilt-size",
