@@ -77,3 +77,11 @@
 - Conversiones comprobadas: 36×2,54=91,4; 52×2,54=132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm.
 - Enlace desde nueva lista «計算ツール» en `ja/index.html`. Hreflang recíproco con site_tool.
 - Problemas: ninguno. Comparativas siguen bloqueadas por red.
+
+## 2026-12-25 — guía nueva
+- Tarea: guía `star-quilt-block` (keyword «star quilt block», 1.900/mes EE. UU.; viernes, primer `todo` no traducción). Comparativas siguen bloqueadas (sin acceso a webs de competidores).
+- URL: https://quiltoapp.com/star-quilt-block/
+- Search Console: sí (solo por página). 1 clic en el sitio; páginas EN con 100+ impresiones: crib (127), fabric-conversion (134), fabric-yardage (119), king (116), queen (136). Ninguna candidata a mejora (200+). No se pidió query+page; sin items nuevos (king-quilt-size aún sin items de traducción).
+- Cifras comprobadas con Python (Fractions): unidad u = bloque/4; esquina u+½, centro 2u+½, cuadrado grande 2u+1¼, pequeños u+⅞; 12″ → 3½/6½/7¼/3⅞; 6″ → 2/3½/4¼/2⅜; 8″ → 2½/4½/5¼/2⅞; 10″ → 3/5½/6¼/3⅜; 14″ → 4/7½/8¼/4⅜; 16″ → 4½/8½/9¼/4⅞. Ejemplo 20 bloques de 12″: centros 4 tiras = 26″, grandes 4 tiras = 29″ (estrella 55″ ≈ 1 5/8 yd); esquinas 8 tiras = 28″, pequeños 8 tiras = 31″ (fondo 59″ → 1 3/4 yd).
+- Enlaces contextuales desde flying-geese-calculator y half-square-triangle-calculator (lastmod actualizado).
+- Problemas: ninguno.

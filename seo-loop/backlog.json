@@ -212,7 +212,8 @@
       "volume_us": 1900,
       "notes": "Sawtooth/Ohio star cutting chart per finished size using flying geese + HST math; link /flying-geese-calculator/ and /half-square-triangle-calculator/.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-25"
     },
     {
       "slug": "table-runner-size",
