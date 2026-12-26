@@ -223,7 +223,8 @@
       "volume_us": 1300,
       "notes": "Standard runner sizes by table size and overhang; quilted runner fabric needs.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-26"
     },
     {
       "slug": "hexagon-quilt",
