@@ -85,3 +85,11 @@
 - Cifras comprobadas con Python (Fractions): unidad u = bloque/4; esquina u+½, centro 2u+½, cuadrado grande 2u+1¼, pequeños u+⅞; 12″ → 3½/6½/7¼/3⅞; 6″ → 2/3½/4¼/2⅜; 8″ → 2½/4½/5¼/2⅞; 10″ → 3/5½/6¼/3⅜; 14″ → 4/7½/8¼/4⅜; 16″ → 4½/8½/9¼/4⅞. Ejemplo 20 bloques de 12″: centros 4 tiras = 26″, grandes 4 tiras = 29″ (estrella 55″ ≈ 1 5/8 yd); esquinas 8 tiras = 28″, pequeños 8 tiras = 31″ (fondo 59″ → 1 3/4 yd).
 - Enlaces contextuales desde flying-geese-calculator y half-square-triangle-calculator (lastmod actualizado).
 - Problemas: ninguno.
+
+## 2026-12-26 — guía nueva
+- Tarea: guía `table-runner-size` (keyword «table runner size», 1.300/mes EE. UU.; sábado, primer `todo` no traducción). Comparativas siguen bloqueadas (sin acceso a webs de competidores).
+- URL: https://quiltoapp.com/table-runner-size/
+- Search Console: sí (solo por página). 1 clic en el sitio; ninguna página con 200+ impresiones salvo la portada (199, pos. 21,8); queen 142, fabric-conversion 142, crib 130, king 120, fabric-yardage 123, quilt-size-chart 126. Sin candidatas a mejora ni items nuevos.
+- Cifras comprobadas con Python: largo = mesa + 2×caída (48→60/66/72; 60→72/78/84; 72→84/90/96; 84→96/102/108; 96→108/114/120); ancho ≈ mesa÷3. Ejemplo 14″×72″: tapa 14 1/2×72 1/2 (72,5÷36=2,01 → 2 1/8 yd); trasera/guata 16×74 (2,06 → 2 1/8 yd); binding 2×(14+72)+10=182″ ÷40=4,55 → 5 tiras×2 1/2″=12 1/2″ → 3/8 yd.
+- Enlaces contextuales desde quilt-size-chart, quilt-binding-calculator y lap-quilt-size (lastmod actualizado). La portada enlaza tamaños desde quilt-size-chart (hecho a mano).
+- Problemas: ninguno.
