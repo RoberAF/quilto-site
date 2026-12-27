@@ -265,7 +265,8 @@
       "volume_us": 590,
       "notes": "IMPROVE /king-quilt-size/ (already covers Cal king): make the Cal king part answer the query directly (H2, dimensions, FAQ). No new URL.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-27"
     },
     {
       "slug": "fat-eighth-size",

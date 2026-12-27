@@ -93,3 +93,11 @@
 - Cifras comprobadas con Python: largo = mesa + 2×caída (48→60/66/72; 60→72/78/84; 72→84/90/96; 84→96/102/108; 96→108/114/120); ancho ≈ mesa÷3. Ejemplo 14″×72″: tapa 14 1/2×72 1/2 (72,5÷36=2,01 → 2 1/8 yd); trasera/guata 16×74 (2,06 → 2 1/8 yd); binding 2×(14+72)+10=182″ ÷40=4,55 → 5 tiras×2 1/2″=12 1/2″ → 3/8 yd.
 - Enlaces contextuales desde quilt-size-chart, quilt-binding-calculator y lap-quilt-size (lastmod actualizado). La portada enlaza tamaños desde quilt-size-chart (hecho a mano).
 - Problemas: ninguno.
+
+## 2026-12-27 — mejora
+- Tarea: mejora de `king-quilt-size` para «california king quilt size» (590/mes EE. UU.; domingo, primer `improve`). Sin candidatas de Search Console (200+ impresiones y pos. ≤12).
+- URL: https://quiltoapp.com/king-quilt-size/
+- Cambios: title/H1/migas/JSON-LD con «King and California King Quilt Size»; nueva sección «King vs California king» con tabla; nueva FAQ «Is a California king quilt the same as a king?» en HTML y JSON-LD; lastmod y dateModified actualizados. URL sin cambios.
+- Search Console: sí (solo por página). 1 clic en el sitio; portada 212 impresiones pos. 22; king 139 (pos. 49), queen 153, crib 154, fabric-conversion 152. No se pidió query+page.
+- Cifras comprobadas: king 76×80 + 24 = 100 ancho, 80+12 = 92 largo; Cal king 72×84 → 96×96; 76×2,54=193,0; 80×2,54=203,2; 100→254,0; 92→233,7; 72→182,9; 84→213,4; 96→243,8.
+- Problemas: ninguno. Comparativas siguen bloqueadas por red.
