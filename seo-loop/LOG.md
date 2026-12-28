@@ -101,3 +101,11 @@
 - Search Console: sí (solo por página). 1 clic en el sitio; portada 212 impresiones pos. 22; king 139 (pos. 49), queen 153, crib 154, fabric-conversion 152. No se pidió query+page.
 - Cifras comprobadas: king 76×80 + 24 = 100 ancho, 80+12 = 92 largo; Cal king 72×84 → 96×96; 76×2,54=193,0; 80×2,54=203,2; 100→254,0; 92→233,7; 72→182,9; 84→213,4; 96→243,8.
 - Problemas: ninguno. Comparativas siguen bloqueadas por red.
+
+## 2026-12-28 — guía nueva
+- Tarea: guía `hexagon-quilt` (keyword «hexagon quilt», 1.600/mes EE. UU.; lunes, primer `todo` no traducción). Comparativas siguen bloqueadas.
+- URL: https://quiltoapp.com/hexagon-quilt/
+- Search Console: sí (query+page, 20+ impresiones): solo «quilt backing calculator» en la portada (46 imp., pos. 9,3, ya con página). Sin candidatas ni items nuevos.
+- Cifras comprobadas con Python: lado s → entre caras s·√3, entre puntas 2s, área 2,598·s² (2″ → 3,46/4/10,39; 1″ → 1,73/2/2,60). Cobertura (columnas=ceil((W−0,5s)/1,5s), filas=ceil(H/(1,732s)−½)): throw 50×65 → 1″ 1.254, 2″ 323 (17×19; 52×67,5″), 3″ 143; baby 720/180/80; twin 2.444/598/272; queen 3.720/930/420. Yardas: tira 4″, 8 hex por tira de 40″, 41 tiras = 164″ ≈ 4 5/8 yd (cota superior).
+- Enlaces contextuales desde quilt-size-chart y quilt-block-calculator (lastmod actualizado).
+- Problemas: ninguno.
