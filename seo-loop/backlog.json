@@ -36,8 +36,9 @@
       "en_slug": "crib-quilt-size",
       "lang": "pt-BR",
       "source": "gsc",
-      "status": "todo",
-      "notes": "EN page has 100+ impressions in 28 days; static page, no calc.js"
+      "status": "done",
+      "notes": "EN page has 100+ impressions in 28 days; static page, no calc.js",
+      "date": "2026-12-29"
     },
     {
       "slug": "es/crib-quilt-size",

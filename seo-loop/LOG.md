@@ -109,3 +109,10 @@
 - Cifras comprobadas con Python: lado s → entre caras s·√3, entre puntas 2s, área 2,598·s² (2″ → 3,46/4/10,39; 1″ → 1,73/2/2,60). Cobertura (columnas=ceil((W−0,5s)/1,5s), filas=ceil(H/(1,732s)−½)): throw 50×65 → 1″ 1.254, 2″ 323 (17×19; 52×67,5″), 3″ 143; baby 720/180/80; twin 2.444/598/272; queen 3.720/930/420. Yardas: tira 4″, 8 hex por tira de 40″, 41 tiras = 164″ ≈ 4 5/8 yd (cota superior).
 - Enlaces contextuales desde quilt-size-chart y quilt-block-calculator (lastmod actualizado).
 - Problemas: ninguno.
+
+## 2026-12-29 — traducción
+- Tarea: traducción al portugués (pt-BR) de `crib-quilt-size` → `pt-BR/tamanho-colcha-berco/` (primera `translation` pendiente; martes).
+- URL: https://quiltoapp.com/pt-BR/tamanho-colcha-berco/
+- Search Console: sí (page + query/page). Portada 233 imp. (pos. 21,7, 1 clic); crib 192, queen 202 (pos. 57,9), quilt-size-chart 338 (pos. 79,9), fabric-conversion 176, king 172. Candidatas a mejora (pos. ≤12): ninguna. Consultas: «quilt backing calculator» (46, pos. 9,3, ya con página) y «quilto» (marca).
+- Conversiones reutilizadas y revisadas (cm primero): 36→91,4; 52→132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm. Hreflang recíproco (en, ja, pt-BR) con site_tool; enlace desde `pt-BR/index.html` (nueva lista «Calculadoras»).
+- Problemas: ninguno. Comparativas siguen bloqueadas por red.
