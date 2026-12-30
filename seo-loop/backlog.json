@@ -246,7 +246,8 @@
       "volume_us": 720,
       "notes": "Cutting chart per finished block size, layout math for each bed size.",
       "source": "dataforseo-2026-12-15",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-30"
     },
     {
       "slug": "half-square-triangle-chart",

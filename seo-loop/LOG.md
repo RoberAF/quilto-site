@@ -116,3 +116,11 @@
 - Search Console: sí (page + query/page). Portada 233 imp. (pos. 21,7, 1 clic); crib 192, queen 202 (pos. 57,9), quilt-size-chart 338 (pos. 79,9), fabric-conversion 176, king 172. Candidatas a mejora (pos. ≤12): ninguna. Consultas: «quilt backing calculator» (46, pos. 9,3, ya con página) y «quilto» (marca).
 - Conversiones reutilizadas y revisadas (cm primero): 36→91,4; 52→132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm. Hreflang recíproco (en, ja, pt-BR) con site_tool; enlace desde `pt-BR/index.html` (nueva lista «Calculadoras»).
 - Problemas: ninguno. Comparativas siguen bloqueadas por red.
+
+## 2026-12-30 — guía nueva
+- Tarea: guía `nine-patch-quilt` (keyword «nine patch quilt», 720/mes EE. UU.; miércoles, primer `todo` no traducción). Comparativas siguen bloqueadas (sin acceso a webs de competidores).
+- URL: https://quiltoapp.com/nine-patch-quilt/
+- Search Console: sí (query+page y page). Portada 247 imp. (pos. 22,3); quilt-size-chart 482 (pos. 80), queen 241, crib 205, fabric-conversion 191, king 185. Sin candidatas a mejora (ninguna con pos. ≤12). No se añadieron items de traducción nuevos (king, twin, quilt-size-chart, fabric-conversion con 100+ imp. aún sin items; pendiente para otra ejecución).
+- Cifras comprobadas con Python (Fractions): corte = bloque÷3 + ½″ (3″→1½, 4½″→2, 6″→2½, 7½″→3, 9″→3½, 12″→4½); segmentos por tira de 40″: 26/20/16/13/11/8. Ejemplo 20 bloques de 12″: 5 sets A + 3 sets B; oscuro 13 tiras×4½=58½″=1 5/8 yd; claro 11 tiras=49½″=1 3/8 yd. Tabla 12/20/48/64 bloques calculada igual.
+- Enlaces contextuales desde star-quilt-block y quilt-block-calculator (lastmod actualizado).
+- Problemas: ninguno.
