@@ -124,3 +124,10 @@
 - Cifras comprobadas con Python (Fractions): corte = bloque÷3 + ½″ (3″→1½, 4½″→2, 6″→2½, 7½″→3, 9″→3½, 12″→4½); segmentos por tira de 40″: 26/20/16/13/11/8. Ejemplo 20 bloques de 12″: 5 sets A + 3 sets B; oscuro 13 tiras×4½=58½″=1 5/8 yd; claro 11 tiras=49½″=1 3/8 yd. Tabla 12/20/48/64 bloques calculada igual.
 - Enlaces contextuales desde star-quilt-block y quilt-block-calculator (lastmod actualizado).
 - Problemas: ninguno.
+
+## 2026-12-31 — traducción
+- Tarea: traducción al español (es) de `crib-quilt-size` → `es/tamano-colcha-cuna/` (primera `translation` pendiente; jueves).
+- URL: https://quiltoapp.com/es/tamano-colcha-cuna/
+- Search Console: sí (query+page y page). crib-quilt-size 216 imp. (pos. 47,9); portada 262 (pos. 22,6); quilt-size-chart 568, queen 268, fabric-conversion 205, king 201. Sin candidatas a mejora (ninguna con pos. ≤12) ni consultas nuevas sin página.
+- Conversiones reutilizadas de la versión pt-BR (cm primero): 36→91,4; 52→132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm. Hreflang recíproco (en, es, ja, pt-BR) con site_tool; enlace desde `es/index.html` (nueva lista «Calculadoras»).
+- Problemas: ninguno. Comparativas siguen bloqueadas por red.
