@@ -131,3 +131,11 @@
 - Search Console: sí (query+page y page). crib-quilt-size 216 imp. (pos. 47,9); portada 262 (pos. 22,6); quilt-size-chart 568, queen 268, fabric-conversion 205, king 201. Sin candidatas a mejora (ninguna con pos. ≤12) ni consultas nuevas sin página.
 - Conversiones reutilizadas de la versión pt-BR (cm primero): 36→91,4; 52→132,1; 28→71,1; 45×60→114,3×152,4; 2 1/2 yd=2,29 m; 1 1/4 yd=1,14 m; 3/8 yd=0,34 m; 32″=81 cm. Hreflang recíproco (en, es, ja, pt-BR) con site_tool; enlace desde `es/index.html` (nueva lista «Calculadoras»).
 - Problemas: ninguno. Comparativas siguen bloqueadas por red.
+
+## 2027-01-01 — guía nueva
+- Tarea: guía `fat-eighth-size` (keyword «fat eighth size», 590/mes EE. UU.; viernes, primer `todo` no traducción). Comparativas siguen bloqueadas.
+- URL: https://quiltoapp.com/fat-eighth-size/
+- Search Console: sí (query+page y page). Solo «quilt backing calculator» (48 imp., pos. 9,3, ya con página) y «quilto» (marca). Candidatas a mejora (pos. ≤12): ninguna. Pendiente: crear items de traducción para king, twin, quilt-size-chart y fabric-conversion (100+ imp.).
+- Cifras comprobadas: 9×21=189 sq in ×8 = 1.512; cm 22,9×53,3; long eighth 4½×42 = 189. Cortes: 5″→1×4=4; 4½″→2×4=8; 3½″→2×6=12; 2½″→3×8=24; 2″→4×10=40. Ejemplo 56×72 con cuadrados de 4½″ (acabados 4″) = 14×18=252 → 32 fat eighths = 4 yd.
+- Enlaces contextuales desde fat-quarter-size (fila de la tabla) y precut-calculator (lastmod actualizado). Además, en fat-quarter-size el pie enlazaba «Queen» a fat-quarter-size; corregido a queen-quilt-size (el resto de páginas ya estaba bien).
+- Problemas: ninguno.
