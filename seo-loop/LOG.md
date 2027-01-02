@@ -139,3 +139,11 @@
 - Cifras comprobadas: 9×21=189 sq in ×8 = 1.512; cm 22,9×53,3; long eighth 4½×42 = 189. Cortes: 5″→1×4=4; 4½″→2×4=8; 3½″→2×6=12; 2½″→3×8=24; 2″→4×10=40. Ejemplo 56×72 con cuadrados de 4½″ (acabados 4″) = 14×18=252 → 32 fat eighths = 4 yd.
 - Enlaces contextuales desde fat-quarter-size (fila de la tabla) y precut-calculator (lastmod actualizado). Además, en fat-quarter-size el pie enlazaba «Queen» a fat-quarter-size; corregido a queen-quilt-size (el resto de páginas ya estaba bien).
 - Problemas: ninguno.
+
+## 2027-01-02 — guía nueva
+- Tarea: guía `how-to-square-up-a-quilt` (keyword «how to square up a quilt», 320/mes EE. UU.; sábado, primer `todo` no traducción). Comparativas siguen bloqueadas.
+- URL: https://quiltoapp.com/how-to-square-up-a-quilt/
+- Search Console: sí (query+page y page). Sin candidatas a mejora (ninguna con 200+ imp. y pos. ≤12) ni consultas nuevas sin página. Pendiente: items de traducción para king, twin, quilt-size-chart y fabric-conversion (100+ imp.).
+- Cifras comprobadas con Python: recorte = acabado + ½″ (6→6½/16,5 cm … 18→18½/47,0 cm); marca central = mitad. Ejemplo 13″ → 12½″: ¼″ por lado. Medias 60,5/61/60,75 → 60¾″; 48,25/48,75/48,5 → 48½″. Diagonal 48×60 = √5.904 = 76,84″; 36×48 → 60″.
+- Enlaces contextuales desde quilt-block-calculator y half-square-triangle-calculator (lastmod actualizado). Además, en nine-patch-quilt el pie llevaba la etiqueta «Star quilt block» apuntando a nine-patch-quilt; corregido.
+- Problemas: ninguno.
